@@ -46,7 +46,7 @@
   },
   "dependencies": {
     "@mozilla/readability": "^0.6.0",
-    "linkedom": "^0.16.0",
+    "linkedom": "^0.18.15",
     "p-limit": "^6.1.0",
     "promise.try": "^2.0.1",
     "smol-toml": "^1.8.0",
